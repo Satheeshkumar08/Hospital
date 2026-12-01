@@ -1,0 +1,13 @@
+{
+  "name": "cloudhms-lambda-backend",
+  "version": "1.0.0",
+  "description": "AWS Lambda REST Backend for Cloud-Based Hospital Management System",
+  "main": "index.js",
+  "scripts": {
+    "build:zip": "node build_zip.js"
+  },
+  "dependencies": {
+    "@aws-sdk/s3-request-presigner": "^3.600.0",
+    "mysql2": "^3.11.0"
+  }
+}
