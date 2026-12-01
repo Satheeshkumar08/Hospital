@@ -1,0 +1,20 @@
+# AWS Credentials & Secrets
+.aws/
+*.env
+*.pem
+credentials.json
+
+# Local SQLite databases & Logs
+*.db
+*.log
+
+# Node & Lambda dependencies
+node_modules/
+lambda_deployment.zip
+lambda_function.zip
+
+# Terraform Local State
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
